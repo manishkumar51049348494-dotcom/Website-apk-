@@ -1,0 +1,24 @@
+package com.revenuecat.purchases.ui.revenuecatui.components.video;
+
+import com.google.firebase.encoders.json.BuildConfig;
+import com.revenuecat.purchases.ui.revenuecatui.data.PaywallState;
+import fg.InterfaceC3541a;
+import kotlin.Metadata;
+import kotlin.jvm.internal.n;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(d1 = {"\u0000\n\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\u0010\u0000\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"<anonymous>", BuildConfig.FLAVOR, "invoke", "()Ljava/lang/Integer;"}, k = 3, mv = {1, 8, 0}, xi = 48)
+public final class VideoComponentStateKt$rememberUpdatedVideoComponentState$3$1 extends n implements InterfaceC3541a {
+    final /* synthetic */ PaywallState.Loaded.Components $paywallState;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public VideoComponentStateKt$rememberUpdatedVideoComponentState$3$1(PaywallState.Loaded.Components components) {
+        super(0);
+        this.$paywallState = components;
+    }
+
+    @Override // fg.InterfaceC3541a
+    public final Integer invoke() {
+        return Integer.valueOf(this.$paywallState.getSelectedTabIndex());
+    }
+}

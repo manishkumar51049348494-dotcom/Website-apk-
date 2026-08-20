@@ -1,0 +1,136 @@
+###### Class u8.C5302d2 (u8.d2)
+.class public final Lu8/d2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/firebase/encoders/ObjectEncoder;
+
+
+# static fields
+.field public static final a:Lu8/d2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 3
+
+    new-instance v0, Lu8/d2;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lu8/d2;->a:Lu8/d2;
+
+    const-string v0, "screenName"
+
+    invoke-static {v0}, Lcom/google/firebase/encoders/FieldDescriptor;->builder(Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    const-string v2, "sessionId"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/4 v1, 0x2
+
+    const-string v2, "timestampMs"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/4 v1, 0x3
+
+    const-string v2, "options"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/4 v1, 0x4
+
+    const-string v2, "elementName"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/4 v1, 0x5
+
+    const-string v2, "isAutoCaptureMode"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/4 v1, 0x6
+
+    const-string v2, "pageIndex"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/4 v1, 0x7
+
+    const-string v2, "appliedToAllPages"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/16 v1, 0x8
+
+    const-string v2, "errorCode"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/16 v1, 0x9
+
+    const-string v2, "callerAppId"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/16 v1, 0xa
+
+    const-string v2, "cleanUpStrokeSize"
+
+    invoke-static {v1, v0, v2}, Lo0/a;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+
+    move-result-object v0
+
+    const/16 v1, 0xb
+
+    invoke-static {v1, v0}, Lo0/a;->l(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic encode(Ljava/lang/Object;Ljava/lang/Object;)V
+    .registers 3
+
+    if-nez p1, :cond_6
+
+    check-cast p2, Lcom/google/firebase/encoders/ObjectEncoderContext;
+
+    const/4 p1, 0x0
+
+    throw p1
+
+    :cond_6
+    new-instance p1, Ljava/lang/ClassCastException;
+
+    invoke-direct {p1}, Ljava/lang/ClassCastException;-><init>()V
+
+    throw p1
+.end method

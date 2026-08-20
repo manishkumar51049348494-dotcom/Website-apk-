@@ -1,0 +1,111 @@
+###### Class com.revenuecat.purchases.ui.revenuecatui.templates.Template5Kt$Template5PortraitContent$1$1 (com.revenuecat.purchases.ui.revenuecatui.templates.Template5Kt$Template5PortraitContent$1$1)
+.class final Lcom/revenuecat/purchases/ui/revenuecatui/templates/Template5Kt$Template5PortraitContent$1$1;
+.super Lkotlin/jvm/internal/n;
+.source "SourceFile"
+
+# interfaces
+.implements Lfg/k;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/revenuecat/purchases/ui/revenuecatui/templates/Template5Kt;->Template5PortraitContent(Lo0/C;Lcom/revenuecat/purchases/ui/revenuecatui/data/PaywallState$Loaded$Legacy;Lcom/revenuecat/purchases/ui/revenuecatui/data/PaywallViewModel;ZLR0/l;I)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/n;",
+        "Lfg/k;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0010\u0003\u001a\u00020\u0000*\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002"
+    }
+    d2 = {
+        "Li1/r;",
+        "invoke",
+        "(Li1/r;)Li1/r;",
+        "<anonymous>"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $scrollState:Li0/N0;
+
+.field final synthetic $this_Template5PortraitContent:Lo0/C;
+
+
+# direct methods
+.method public constructor <init>(Lo0/C;Li0/N0;)V
+    .registers 3
+
+    iput-object p1, p0, Lcom/revenuecat/purchases/ui/revenuecatui/templates/Template5Kt$Template5PortraitContent$1$1;->$this_Template5PortraitContent:Lo0/C;
+
+    iput-object p2, p0, Lcom/revenuecat/purchases/ui/revenuecatui/templates/Template5Kt$Template5PortraitContent$1$1;->$scrollState:Li0/N0;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Li1/r;)Li1/r;
+    .registers 5
+
+    const-string v0, "$this$conditional"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    iget-object p1, p0, Lcom/revenuecat/purchases/ui/revenuecatui/templates/Template5Kt$Template5PortraitContent$1$1;->$this_Template5PortraitContent:Lo0/C;
+
+    .line 3
+    iget-object v0, p0, Lcom/revenuecat/purchases/ui/revenuecatui/templates/Template5Kt$Template5PortraitContent$1$1;->$scrollState:Li0/N0;
+
+    const/16 v1, 0xe
+
+    sget-object v2, Li1/o;->X:Li1/o;
+
+    invoke-static {v2, v0, v1}, Li0/z;->z(Li1/r;Li0/N0;I)Li1/r;
+
+    move-result-object v0
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    .line 4
+    invoke-static {p1, v0, v1}, Lo0/C;->a(Lo0/C;Li1/r;F)Li1/r;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 2
+
+    .line 1
+    check-cast p1, Li1/r;
+
+    invoke-virtual {p0, p1}, Lcom/revenuecat/purchases/ui/revenuecatui/templates/Template5Kt$Template5PortraitContent$1$1;->invoke(Li1/r;)Li1/r;
+
+    move-result-object p1
+
+    return-object p1
+.end method

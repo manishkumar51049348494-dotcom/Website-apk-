@@ -1,0 +1,121 @@
+###### Class com.google.firebase.inappmessaging.internal.GrpcClient_Factory (com.google.firebase.inappmessaging.internal.GrpcClient_Factory)
+.class public final Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/firebase/inappmessaging/dagger/internal/Factory;
+
+
+# annotations
+.annotation build Lcom/google/firebase/inappmessaging/dagger/internal/DaggerGenerated;
+.end annotation
+
+.annotation build Lcom/google/firebase/inappmessaging/dagger/internal/QualifierMetadata;
+.end annotation
+
+.annotation build Lcom/google/firebase/inappmessaging/dagger/internal/ScopeMetadata;
+    value = "com.google.firebase.inappmessaging.internal.injection.scopes.FirebaseAppScope"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/google/firebase/inappmessaging/dagger/internal/Factory<",
+        "Lcom/google/firebase/inappmessaging/internal/GrpcClient;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final stubProvider:Lcom/google/firebase/inappmessaging/dagger/internal/Provider;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/firebase/inappmessaging/dagger/internal/Provider<",
+            "Lga/k;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method private constructor <init>(Lcom/google/firebase/inappmessaging/dagger/internal/Provider;)V
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/firebase/inappmessaging/dagger/internal/Provider<",
+            "Lga/k;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;->stubProvider:Lcom/google/firebase/inappmessaging/dagger/internal/Provider;
+
+    return-void
+.end method
+
+.method public static create(Lcom/google/firebase/inappmessaging/dagger/internal/Provider;)Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/firebase/inappmessaging/dagger/internal/Provider<",
+            "Lga/k;",
+            ">;)",
+            "Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;"
+        }
+    .end annotation
+
+    new-instance v0, Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;
+
+    invoke-direct {v0, p0}, Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;-><init>(Lcom/google/firebase/inappmessaging/dagger/internal/Provider;)V
+
+    return-object v0
+.end method
+
+.method public static newInstance(Lga/k;)Lcom/google/firebase/inappmessaging/internal/GrpcClient;
+    .registers 2
+
+    new-instance v0, Lcom/google/firebase/inappmessaging/internal/GrpcClient;
+
+    invoke-direct {v0, p0}, Lcom/google/firebase/inappmessaging/internal/GrpcClient;-><init>(Lga/k;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public get()Lcom/google/firebase/inappmessaging/internal/GrpcClient;
+    .registers 2
+
+    .line 2
+    iget-object v0, p0, Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;->stubProvider:Lcom/google/firebase/inappmessaging/dagger/internal/Provider;
+
+    invoke-interface {v0}, Lcom/google/firebase/inappmessaging/dagger/internal/Provider;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lga/k;
+
+    invoke-static {v0}, Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;->newInstance(Lga/k;)Lcom/google/firebase/inappmessaging/internal/GrpcClient;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic get()Ljava/lang/Object;
+    .registers 2
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/firebase/inappmessaging/internal/GrpcClient_Factory;->get()Lcom/google/firebase/inappmessaging/internal/GrpcClient;
+
+    move-result-object v0
+
+    return-object v0
+.end method

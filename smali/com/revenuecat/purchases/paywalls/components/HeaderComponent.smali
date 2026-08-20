@@ -1,0 +1,305 @@
+###### Class com.revenuecat.purchases.paywalls.components.HeaderComponent (com.revenuecat.purchases.paywalls.components.HeaderComponent)
+.class public final Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/revenuecat/purchases/paywalls/components/PaywallComponent;
+
+
+# annotations
+.annotation build Lcom/revenuecat/purchases/InternalRevenueCatAPI;
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$$serializer;,
+        Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u00002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\t\u0008\u0007\u0018\u0000 \u00172\u00020\u0001:\u0002\u0018\u0017B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u00a2\u0006\u0004\u0008\u0004\u0010\u0005B%\u0008\u0011\u0012\u0006\u0010\u0007\u001a\u00020\u0006\u0012\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002\u0012\u0008\u0010\t\u001a\u0004\u0018\u00010\u0008\u00a2\u0006\u0004\u0008\u0004\u0010\nJ(\u0010\u0013\u001a\u00020\u00102\u0006\u0010\u000b\u001a\u00020\u00002\u0006\u0010\r\u001a\u00020\u000c2\u0006\u0010\u000f\u001a\u00020\u000eH\u00c1\u0001\u00a2\u0006\u0004\u0008\u0011\u0010\u0012R\u0017\u0010\u0003\u001a\u00020\u00028\u0006\u00a2\u0006\u000c\n\u0004\u0008\u0003\u0010\u0014\u001a\u0004\u0008\u0015\u0010\u0016\u00a8\u0006\u0019"
+    }
+    d2 = {
+        "Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;",
+        "Lcom/revenuecat/purchases/paywalls/components/PaywallComponent;",
+        "Lcom/revenuecat/purchases/paywalls/components/StackComponent;",
+        "stack",
+        "<init>",
+        "(Lcom/revenuecat/purchases/paywalls/components/StackComponent;)V",
+        "",
+        "seen1",
+        "LTh/Y;",
+        "serializationConstructorMarker",
+        "(ILcom/revenuecat/purchases/paywalls/components/StackComponent;LTh/Y;)V",
+        "self",
+        "LSh/b;",
+        "output",
+        "LRh/f;",
+        "serialDesc",
+        "LPf/B;",
+        "write$Self$purchases_defaultsRelease",
+        "(Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;LSh/b;LRh/f;)V",
+        "write$Self",
+        "Lcom/revenuecat/purchases/paywalls/components/StackComponent;",
+        "getStack",
+        "()Lcom/revenuecat/purchases/paywalls/components/StackComponent;",
+        "Companion",
+        "$serializer",
+        "purchases_defaultsRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;
+
+
+# instance fields
+.field private final stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;-><init>(Lkotlin/jvm/internal/f;)V
+
+    sput-object v0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->Companion:Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILcom/revenuecat/purchases/paywalls/components/StackComponent;LTh/Y;)V
+    .registers 5
+    .annotation runtime LPf/c;
+    .end annotation
+
+    and-int/lit8 p3, p1, 0x1
+
+    const/4 v0, 0x1
+
+    if-ne v0, p3, :cond_b
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    return-void
+
+    :cond_b
+    sget-object p2, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$$serializer;->INSTANCE:Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$$serializer;
+
+    invoke-virtual {p2}, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$$serializer;->getDescriptor()LRh/f;
+
+    move-result-object p2
+
+    invoke-static {p1, v0, p2}, LTh/O;->g(IILRh/f;)V
+
+    const/4 p1, 0x0
+
+    throw p1
+.end method
+
+.method public constructor <init>(Lcom/revenuecat/purchases/paywalls/components/StackComponent;)V
+    .registers 3
+
+    const-string v0, "stack"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    return-void
+.end method
+
+.method public static final synthetic write$Self$purchases_defaultsRelease(Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;LSh/b;LRh/f;)V
+    .registers 5
+
+    sget-object v0, Lcom/revenuecat/purchases/paywalls/components/StackComponent$$serializer;->INSTANCE:Lcom/revenuecat/purchases/paywalls/components/StackComponent$$serializer;
+
+    iget-object p0, p0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    const/4 v1, 0x0
+
+    invoke-interface {p1, p2, v1, v0, p0}, LSh/b;->D(LRh/f;ILPh/a;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .registers 5
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    instance-of v1, p1, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_a
+
+    return v2
+
+    :cond_a
+    check-cast p1, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;
+
+    iget-object v1, p0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    iget-object p1, p1, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/m;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_17
+
+    return v2
+
+    :cond_17
+    return v0
+.end method
+
+.method public final synthetic getStack()Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+    .registers 2
+
+    iget-object v0, p0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .registers 2
+
+    iget-object v0, p0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    invoke-virtual {v0}, Lcom/revenuecat/purchases/paywalls/components/StackComponent;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .registers 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "HeaderComponent(stack="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;->stack:Lcom/revenuecat/purchases/paywalls/components/StackComponent;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x29
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+###### Class com.revenuecat.purchases.paywalls.components.HeaderComponent.Companion (com.revenuecat.purchases.paywalls.components.HeaderComponent$Companion)
+.class public final Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0016\u0010\u0006\u001a\u0008\u0012\u0004\u0012\u00020\u00050\u0004H\u00c6\u0001\u00a2\u0006\u0004\u0008\u0006\u0010\u0007\u00a8\u0006\u0008"
+    }
+    d2 = {
+        "Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;",
+        "",
+        "<init>",
+        "()V",
+        "LPh/a;",
+        "Lcom/revenuecat/purchases/paywalls/components/HeaderComponent;",
+        "serializer",
+        "()LPh/a;",
+        "purchases_defaultsRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/f;)V
+    .registers 2
+
+    .line 1
+    invoke-direct {p0}, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final serializer()LPh/a;
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LPh/a;"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$$serializer;->INSTANCE:Lcom/revenuecat/purchases/paywalls/components/HeaderComponent$$serializer;
+
+    return-object v0
+.end method

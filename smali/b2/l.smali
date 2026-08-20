@@ -1,0 +1,319 @@
+###### Class B2.l (B2.l)
+.class public final LB2/l;
+.super LB2/p;
+.source "SourceFile"
+
+
+# instance fields
+.field public e:Landroidx/core/graphics/drawable/IconCompat;
+
+.field public f:Landroidx/core/graphics/drawable/IconCompat;
+
+.field public g:Z
+
+
+# virtual methods
+.method public final a(LB2/t;)V
+    .registers 18
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    iget-object v2, v1, LB2/t;->Z:Ljava/lang/Object;
+
+    check-cast v2, Landroid/app/Notification$Builder;
+
+    iget-object v1, v1, LB2/t;->Y:Ljava/lang/Object;
+
+    check-cast v1, Landroid/content/Context;
+
+    new-instance v3, Landroid/app/Notification$BigPictureStyle;
+
+    invoke-direct {v3, v2}, Landroid/app/Notification$BigPictureStyle;-><init>(Landroid/app/Notification$Builder;)V
+
+    iget-object v2, v0, LB2/p;->c:Ljava/lang/Object;
+
+    check-cast v2, Ljava/lang/CharSequence;
+
+    invoke-virtual {v3, v2}, Landroid/app/Notification$BigPictureStyle;->setBigContentTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$BigPictureStyle;
+
+    move-result-object v2
+
+    iget-object v3, v0, LB2/l;->e:Landroidx/core/graphics/drawable/IconCompat;
+
+    const/4 v4, 0x0
+
+    const/16 v5, 0x1f
+
+    const/4 v6, 0x0
+
+    if-eqz v3, :cond_ee
+
+    sget v7, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    if-lt v7, v5, :cond_2e
+
+    invoke-virtual {v3, v1}, Landroidx/core/graphics/drawable/IconCompat;->e(Landroid/content/Context;)Landroid/graphics/drawable/Icon;
+
+    move-result-object v3
+
+    invoke-static {v2, v3}, LB2/k;->a(Landroid/app/Notification$BigPictureStyle;Landroid/graphics/drawable/Icon;)V
+
+    goto/16 :goto_ee
+
+    :cond_2e
+    invoke-virtual {v3}, Landroidx/core/graphics/drawable/IconCompat;->c()I
+
+    move-result v3
+
+    const/4 v7, 0x1
+
+    if-ne v3, v7, :cond_ee
+
+    iget-object v3, v0, LB2/l;->e:Landroidx/core/graphics/drawable/IconCompat;
+
+    iget v8, v3, Landroidx/core/graphics/drawable/IconCompat;->a:I
+
+    const/4 v9, -0x1
+
+    if-ne v8, v9, :cond_49
+
+    iget-object v3, v3, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
+
+    instance-of v7, v3, Landroid/graphics/Bitmap;
+
+    if-eqz v7, :cond_46
+
+    check-cast v3, Landroid/graphics/Bitmap;
+
+    goto/16 :goto_d5
+
+    :cond_46
+    move-object v3, v6
+
+    goto/16 :goto_d5
+
+    :cond_49
+    if-ne v8, v7, :cond_51
+
+    iget-object v3, v3, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
+
+    check-cast v3, Landroid/graphics/Bitmap;
+
+    goto/16 :goto_d5
+
+    :cond_51
+    const/4 v7, 0x5
+
+    if-ne v8, v7, :cond_da
+
+    iget-object v3, v3, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
+
+    check-cast v3, Landroid/graphics/Bitmap;
+
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v7
+
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v8
+
+    invoke-static {v7, v8}, Ljava/lang/Math;->min(II)I
+
+    move-result v7
+
+    int-to-float v7, v7
+
+    const v8, 0x3f2aaaab
+
+    mul-float/2addr v7, v8
+
+    float-to-int v7, v7
+
+    sget-object v8, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {v7, v7, v8}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v8
+
+    new-instance v9, Landroid/graphics/Canvas;
+
+    invoke-direct {v9, v8}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+
+    new-instance v10, Landroid/graphics/Paint;
+
+    const/4 v11, 0x3
+
+    invoke-direct {v10, v11}, Landroid/graphics/Paint;-><init>(I)V
+
+    int-to-float v11, v7
+
+    const/high16 v12, 0x3f000000    # 0.5f
+
+    mul-float/2addr v12, v11
+
+    const v13, 0x3f6aaaab
+
+    mul-float/2addr v13, v12
+
+    const v14, 0x3c2aaaab
+
+    mul-float/2addr v14, v11
+
+    invoke-virtual {v10, v4}, Landroid/graphics/Paint;->setColor(I)V
+
+    const v15, 0x3caaaaab
+
+    mul-float/2addr v11, v15
+
+    const/high16 v15, 0x3d000000    # 0.03125f
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v10, v14, v4, v11, v15}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
+
+    invoke-virtual {v9, v12, v12, v13, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    const/high16 v11, 0x1e000000
+
+    invoke-virtual {v10, v14, v4, v4, v11}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
+
+    invoke-virtual {v9, v12, v12, v13, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v10}, Landroid/graphics/Paint;->clearShadowLayer()V
+
+    const/high16 v4, -0x1000000
+
+    invoke-virtual {v10, v4}, Landroid/graphics/Paint;->setColor(I)V
+
+    new-instance v4, Landroid/graphics/BitmapShader;
+
+    sget-object v11, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+
+    invoke-direct {v4, v3, v11, v11}, Landroid/graphics/BitmapShader;-><init>(Landroid/graphics/Bitmap;Landroid/graphics/Shader$TileMode;Landroid/graphics/Shader$TileMode;)V
+
+    new-instance v11, Landroid/graphics/Matrix;
+
+    invoke-direct {v11}, Landroid/graphics/Matrix;-><init>()V
+
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v14
+
+    sub-int/2addr v14, v7
+
+    neg-int v14, v14
+
+    int-to-float v14, v14
+
+    const/high16 v15, 0x40000000    # 2.0f
+
+    div-float/2addr v14, v15
+
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v3
+
+    sub-int/2addr v3, v7
+
+    neg-int v3, v3
+
+    int-to-float v3, v3
+
+    div-float/2addr v3, v15
+
+    invoke-virtual {v11, v14, v3}, Landroid/graphics/Matrix;->setTranslate(FF)V
+
+    invoke-virtual {v4, v11}, Landroid/graphics/Shader;->setLocalMatrix(Landroid/graphics/Matrix;)V
+
+    invoke-virtual {v10, v4}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+
+    invoke-virtual {v9, v12, v12, v13, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v9, v6}, Landroid/graphics/Canvas;->setBitmap(Landroid/graphics/Bitmap;)V
+
+    move-object v3, v8
+
+    :goto_d5
+    invoke-virtual {v2, v3}, Landroid/app/Notification$BigPictureStyle;->bigPicture(Landroid/graphics/Bitmap;)Landroid/app/Notification$BigPictureStyle;
+
+    move-result-object v2
+
+    goto :goto_ee
+
+    :cond_da
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v4, "called getBitmap() on "
+
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_ee
+    :goto_ee
+    iget-boolean v3, v0, LB2/l;->g:Z
+
+    if-eqz v3, :cond_101
+
+    iget-object v3, v0, LB2/l;->f:Landroidx/core/graphics/drawable/IconCompat;
+
+    if-nez v3, :cond_fa
+
+    invoke-virtual {v2, v6}, Landroid/app/Notification$BigPictureStyle;->bigLargeIcon(Landroid/graphics/Bitmap;)Landroid/app/Notification$BigPictureStyle;
+
+    goto :goto_101
+
+    :cond_fa
+    invoke-virtual {v3, v1}, Landroidx/core/graphics/drawable/IconCompat;->e(Landroid/content/Context;)Landroid/graphics/drawable/Icon;
+
+    move-result-object v1
+
+    invoke-virtual {v2, v1}, Landroid/app/Notification$BigPictureStyle;->bigLargeIcon(Landroid/graphics/drawable/Icon;)Landroid/app/Notification$BigPictureStyle;
+
+    :cond_101
+    :goto_101
+    iget-boolean v1, v0, LB2/p;->a:Z
+
+    if-eqz v1, :cond_10c
+
+    iget-object v1, v0, LB2/p;->d:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/CharSequence;
+
+    invoke-virtual {v2, v1}, Landroid/app/Notification$BigPictureStyle;->setSummaryText(Ljava/lang/CharSequence;)Landroid/app/Notification$BigPictureStyle;
+
+    :cond_10c
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    if-lt v1, v5, :cond_117
+
+    const/4 v1, 0x0
+
+    invoke-static {v2, v1}, LB2/k;->c(Landroid/app/Notification$BigPictureStyle;Z)V
+
+    invoke-static {v2, v6}, LB2/k;->b(Landroid/app/Notification$BigPictureStyle;Ljava/lang/CharSequence;)V
+
+    :cond_117
+    return-void
+.end method
+
+.method public final b()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "androidx.core.app.NotificationCompat$BigPictureStyle"
+
+    return-object v0
+.end method

@@ -1,0 +1,62 @@
+###### Class androidx.room.m0 (androidx.room.m0)
+.class public final Landroidx/room/m0;
+.super LWf/c;
+.source "SourceFile"
+
+
+# instance fields
+.field public X:Landroidx/room/A;
+
+.field public Y:Ljava/lang/String;
+
+.field public Z:[Ljava/lang/String;
+
+.field public i0:I
+
+.field public j0:I
+
+.field public synthetic k0:Ljava/lang/Object;
+
+.field public final synthetic l0:Landroidx/room/q0;
+
+.field public m0:I
+
+
+# direct methods
+.method public constructor <init>(Landroidx/room/q0;LWf/c;)V
+    .registers 3
+
+    iput-object p1, p0, Landroidx/room/m0;->l0:Landroidx/room/q0;
+
+    invoke-direct {p0, p2}, LWf/c;-><init>(LUf/c;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 4
+
+    iput-object p1, p0, Landroidx/room/m0;->k0:Ljava/lang/Object;
+
+    iget p1, p0, Landroidx/room/m0;->m0:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Landroidx/room/m0;->m0:I
+
+    const/4 p1, 0x0
+
+    const/4 v0, 0x0
+
+    iget-object v1, p0, Landroidx/room/m0;->l0:Landroidx/room/q0;
+
+    invoke-static {v1, p1, v0, p0}, Landroidx/room/q0;->d(Landroidx/room/q0;Landroidx/room/c0;ILWf/c;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method

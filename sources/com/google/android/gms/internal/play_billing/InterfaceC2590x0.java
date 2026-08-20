@@ -1,0 +1,10 @@
+package com.google.android.gms.internal.play_billing;
+
+import java.util.List;
+import java.util.RandomAccess;
+
+/* JADX INFO: renamed from: com.google.android.gms.internal.play_billing.x0, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+public interface InterfaceC2590x0 extends List, RandomAccess {
+    InterfaceC2590x0 j(int i5);
+}

@@ -1,0 +1,7 @@
+###### Class com.google.android.gms.internal.play_billing.InterfaceC2552g (com.google.android.gms.internal.play_billing.g)
+.class public interface abstract Lcom/google/android/gms/internal/play_billing/g;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/os/IInterface;

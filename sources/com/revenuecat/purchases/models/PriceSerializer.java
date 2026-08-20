@@ -1,0 +1,71 @@
+package com.revenuecat.purchases.models;
+
+import Ph.a;
+import Rh.f;
+import Sh.b;
+import Sh.c;
+import Sh.d;
+import com.google.firebase.encoders.json.BuildConfig;
+import kotlin.Metadata;
+import kotlin.jvm.internal.m;
+import u8.O7;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u001f\u0010\t\u001a\u00020\b2\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u0002H\u0016¢\u0006\u0004\b\t\u0010\nJ\u0017\u0010\r\u001a\u00020\u00022\u0006\u0010\f\u001a\u00020\u000bH\u0016¢\u0006\u0004\b\r\u0010\u000eR\u0014\u0010\u0010\u001a\u00020\u000f8\u0002X\u0082T¢\u0006\u0006\n\u0004\b\u0010\u0010\u0011R\u0014\u0010\u0012\u001a\u00020\u000f8\u0002X\u0082T¢\u0006\u0006\n\u0004\b\u0012\u0010\u0011R\u0014\u0010\u0013\u001a\u00020\u000f8\u0002X\u0082T¢\u0006\u0006\n\u0004\b\u0013\u0010\u0011R\u001a\u0010\u0015\u001a\u00020\u00148\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\u0015\u0010\u0016\u001a\u0004\b\u0017\u0010\u0018¨\u0006\u0019"}, d2 = {"Lcom/revenuecat/purchases/models/PriceSerializer;", "LPh/a;", "Lcom/revenuecat/purchases/models/Price;", "<init>", "()V", "LSh/d;", "encoder", "value", "LPf/B;", "serialize", "(LSh/d;Lcom/revenuecat/purchases/models/Price;)V", "LSh/c;", "decoder", "deserialize", "(LSh/c;)Lcom/revenuecat/purchases/models/Price;", BuildConfig.FLAVOR, "FORMATTED_INDEX", "I", "AMOUNT_MICROS_INDEX", "CURRENCY_CODE_INDEX", "LRh/f;", "descriptor", "LRh/f;", "getDescriptor", "()LRh/f;", "purchases_defaultsRelease"}, k = 1, mv = {1, 8, 0}, xi = 48)
+public final class PriceSerializer implements a {
+    private static final int AMOUNT_MICROS_INDEX = 1;
+    private static final int CURRENCY_CODE_INDEX = 2;
+    private static final int FORMATTED_INDEX = 0;
+    public static final PriceSerializer INSTANCE = new PriceSerializer();
+    private static final f descriptor = O7.b("Price", new f[0], PriceSerializer$descriptor$1.INSTANCE);
+
+    private PriceSerializer() {
+    }
+
+    @Override // Ph.a
+    public f getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // Ph.a
+    public Price deserialize(c decoder) {
+        m.e(decoder, "decoder");
+        f descriptor2 = getDescriptor();
+        Sh.a aVarB = decoder.b(descriptor2);
+        String strL = BuildConfig.FLAVOR;
+        long jV = 0;
+        String strL2 = BuildConfig.FLAVOR;
+        while (true) {
+            PriceSerializer priceSerializer = INSTANCE;
+            int iW = aVarB.w(priceSerializer.getDescriptor());
+            if (iW == -1) {
+                Price price = new Price(strL, jV, strL2);
+                aVarB.a(descriptor2);
+                return price;
+            }
+            if (iW == 0) {
+                strL = aVarB.l(priceSerializer.getDescriptor(), 0);
+            } else if (iW == 1) {
+                jV = aVarB.v(priceSerializer.getDescriptor(), 1);
+            } else {
+                if (iW != 2) {
+                    throw new IllegalStateException(("Unexpected index: " + iW).toString());
+                }
+                strL2 = aVarB.l(priceSerializer.getDescriptor(), 2);
+            }
+        }
+    }
+
+    @Override // Ph.a
+    public void serialize(d encoder, Price value) {
+        m.e(encoder, "encoder");
+        m.e(value, "value");
+        f descriptor2 = getDescriptor();
+        b bVarB = encoder.b(descriptor2);
+        PriceSerializer priceSerializer = INSTANCE;
+        bVarB.d(priceSerializer.getDescriptor(), 0, value.getFormatted());
+        bVarB.m(priceSerializer.getDescriptor(), 1, value.getAmountMicros());
+        bVarB.d(priceSerializer.getDescriptor(), 2, value.getCurrencyCode());
+        bVarB.a(descriptor2);
+    }
+}

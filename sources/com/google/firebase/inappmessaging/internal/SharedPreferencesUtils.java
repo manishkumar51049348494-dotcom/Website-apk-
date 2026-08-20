@@ -1,0 +1,79 @@
+package com.google.firebase.inappmessaging.internal;
+
+import android.app.Application;
+import android.content.SharedPreferences;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
+import android.os.Bundle;
+import com.google.firebase.FirebaseApp;
+import com.revenuecat.purchases.ui.revenuecatui.helpers.ColorExtractionConstants;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class SharedPreferencesUtils {
+    static final String PREFERENCES_PACKAGE_NAME = "com.google.firebase.inappmessaging";
+    private final FirebaseApp firebaseApp;
+
+    public SharedPreferencesUtils(FirebaseApp firebaseApp) {
+        this.firebaseApp = firebaseApp;
+    }
+
+    public void clearPreference(String str) {
+        SharedPreferences.Editor editorEdit = ((Application) this.firebaseApp.getApplicationContext()).getSharedPreferences("com.google.firebase.inappmessaging", 0).edit();
+        editorEdit.remove(str);
+        editorEdit.apply();
+    }
+
+    public boolean getAndSetBooleanPreference(String str, boolean z10) {
+        SharedPreferences sharedPreferences = ((Application) this.firebaseApp.getApplicationContext()).getSharedPreferences("com.google.firebase.inappmessaging", 0);
+        if (sharedPreferences.contains(str)) {
+            return sharedPreferences.getBoolean(str, z10);
+        }
+        setBooleanPreference(str, z10);
+        return z10;
+    }
+
+    public boolean getBooleanManifestValue(String str, boolean z10) {
+        ApplicationInfo applicationInfo;
+        Bundle bundle;
+        Application application = (Application) this.firebaseApp.getApplicationContext();
+        try {
+            PackageManager packageManager = application.getPackageManager();
+            if (packageManager != null && (applicationInfo = packageManager.getApplicationInfo(application.getPackageName(), ColorExtractionConstants.MINIMUM_ALPHA_THRESHOLD)) != null && (bundle = applicationInfo.metaData) != null && bundle.containsKey(str)) {
+                return applicationInfo.metaData.getBoolean(str);
+            }
+        } catch (PackageManager.NameNotFoundException unused) {
+        }
+        return z10;
+    }
+
+    public boolean getBooleanPreference(String str, boolean z10) {
+        SharedPreferences sharedPreferences = ((Application) this.firebaseApp.getApplicationContext()).getSharedPreferences("com.google.firebase.inappmessaging", 0);
+        return sharedPreferences.contains(str) ? sharedPreferences.getBoolean(str, z10) : z10;
+    }
+
+    public boolean isManifestSet(String str) {
+        ApplicationInfo applicationInfo;
+        Bundle bundle;
+        Application application = (Application) this.firebaseApp.getApplicationContext();
+        try {
+            PackageManager packageManager = application.getPackageManager();
+            if (packageManager != null && (applicationInfo = packageManager.getApplicationInfo(application.getPackageName(), ColorExtractionConstants.MINIMUM_ALPHA_THRESHOLD)) != null && (bundle = applicationInfo.metaData) != null) {
+                if (bundle.containsKey(str)) {
+                    return true;
+                }
+            }
+        } catch (PackageManager.NameNotFoundException unused) {
+        }
+        return false;
+    }
+
+    public boolean isPreferenceSet(String str) {
+        return ((Application) this.firebaseApp.getApplicationContext()).getSharedPreferences("com.google.firebase.inappmessaging", 0).contains(str);
+    }
+
+    public void setBooleanPreference(String str, boolean z10) {
+        SharedPreferences.Editor editorEdit = ((Application) this.firebaseApp.getApplicationContext()).getSharedPreferences("com.google.firebase.inappmessaging", 0).edit();
+        editorEdit.putBoolean(str, z10);
+        editorEdit.apply();
+    }
+}

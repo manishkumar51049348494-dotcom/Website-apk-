@@ -1,0 +1,30 @@
+###### Class P3.a (P3.a)
+.class public final LP3/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:J
+
+.field public final b:Z
+
+.field public final c:Ljava/lang/Object;
+
+.field public d:I
+
+
+# direct methods
+.method public constructor <init>(JZJLjava/lang/Object;)V
+    .registers 7
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-wide p1, p0, LP3/a;->a:J
+
+    iput-boolean p3, p0, LP3/a;->b:Z
+
+    iput-object p6, p0, LP3/a;->c:Ljava/lang/Object;
+
+    return-void
+.end method

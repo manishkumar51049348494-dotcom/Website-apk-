@@ -1,0 +1,6 @@
+package fg;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface o extends Pf.e {
+    Object invoke(Object obj, Object obj2, Object obj3);
+}

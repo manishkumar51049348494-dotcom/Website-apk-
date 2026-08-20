@@ -1,0 +1,26 @@
+package com.revenuecat.purchases.ui.revenuecatui.customercenter.views;
+
+import Pf.B;
+import fg.InterfaceC3541a;
+import kotlin.Metadata;
+import kotlin.jvm.internal.n;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(d1 = {"\u0000\b\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0003\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0001\u0010\u0002"}, d2 = {"LPf/B;", "invoke", "()V", "<anonymous>"}, k = 3, mv = {1, 8, 0})
+public final class CreateSupportTicketViewKt$CreateSupportTicketView_Preview$mockData$3 extends n implements InterfaceC3541a {
+    public static final CreateSupportTicketViewKt$CreateSupportTicketView_Preview$mockData$3 INSTANCE = new CreateSupportTicketViewKt$CreateSupportTicketView_Preview$mockData$3();
+
+    public CreateSupportTicketViewKt$CreateSupportTicketView_Preview$mockData$3() {
+        super(0);
+    }
+
+    /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
+    public final void m715invoke() {
+    }
+
+    @Override // fg.InterfaceC3541a
+    public /* bridge */ /* synthetic */ Object invoke() {
+        m715invoke();
+        return B.f16689a;
+    }
+}

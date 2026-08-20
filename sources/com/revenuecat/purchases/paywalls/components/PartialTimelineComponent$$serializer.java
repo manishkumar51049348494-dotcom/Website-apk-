@@ -1,0 +1,144 @@
+package com.revenuecat.purchases.paywalls.components;
+
+import Pf.InterfaceC1367c;
+import Ph.a;
+import Rh.f;
+import Sh.b;
+import Sh.c;
+import Sh.d;
+import Th.C1654f;
+import Th.E;
+import Th.InterfaceC1672y;
+import Th.O;
+import Th.Q;
+import Th.Y;
+import com.google.firebase.encoders.json.BuildConfig;
+import com.revenuecat.purchases.paywalls.components.TimelineComponent;
+import com.revenuecat.purchases.paywalls.components.properties.Padding;
+import com.revenuecat.purchases.paywalls.components.properties.Padding$$serializer;
+import com.revenuecat.purchases.paywalls.components.properties.Size;
+import com.revenuecat.purchases.paywalls.components.properties.Size$$serializer;
+import com.revenuecat.purchases.ui.revenuecatui.helpers.ColorExtractionConstants;
+import kotlin.Metadata;
+import kotlin.jvm.internal.m;
+import u8.AbstractC5486x7;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(d1 = {"\u0000:\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0011\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\bÇ\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u001a\u0010\u0007\u001a\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00060\u0005HÖ\u0001¢\u0006\u0004\b\u0007\u0010\bJ\u0018\u0010\u000b\u001a\u00020\u00022\u0006\u0010\n\u001a\u00020\tHÖ\u0001¢\u0006\u0004\b\u000b\u0010\fJ \u0010\u0011\u001a\u00020\u00102\u0006\u0010\u000e\u001a\u00020\r2\u0006\u0010\u000f\u001a\u00020\u0002HÖ\u0001¢\u0006\u0004\b\u0011\u0010\u0012R\u0014\u0010\u0016\u001a\u00020\u00138VXÖ\u0005¢\u0006\u0006\u001a\u0004\b\u0014\u0010\u0015¨\u0006\u0017"}, d2 = {"com/revenuecat/purchases/paywalls/components/PartialTimelineComponent.$serializer", "LTh/y;", "Lcom/revenuecat/purchases/paywalls/components/PartialTimelineComponent;", "<init>", "()V", BuildConfig.FLAVOR, "LPh/a;", "childSerializers", "()[LPh/a;", "LSh/c;", "decoder", "deserialize", "(LSh/c;)Lcom/revenuecat/purchases/paywalls/components/PartialTimelineComponent;", "LSh/d;", "encoder", "value", "LPf/B;", "serialize", "(LSh/d;Lcom/revenuecat/purchases/paywalls/components/PartialTimelineComponent;)V", "LRh/f;", "getDescriptor", "()LRh/f;", "descriptor", "purchases_defaultsRelease"}, k = 1, mv = {1, 8, 0}, xi = 48)
+@InterfaceC1367c
+public final class PartialTimelineComponent$$serializer implements InterfaceC1672y {
+    public static final PartialTimelineComponent$$serializer INSTANCE;
+    private static final /* synthetic */ Q descriptor;
+
+    static {
+        PartialTimelineComponent$$serializer partialTimelineComponent$$serializer = new PartialTimelineComponent$$serializer();
+        INSTANCE = partialTimelineComponent$$serializer;
+        Q q10 = new Q("com.revenuecat.purchases.paywalls.components.PartialTimelineComponent", partialTimelineComponent$$serializer, 8);
+        q10.b("visible", true);
+        q10.b("item_spacing", true);
+        q10.b("text_spacing", true);
+        q10.b("column_gutter", true);
+        q10.b("icon_alignment", true);
+        q10.b("size", true);
+        q10.b("padding", true);
+        q10.b("margin", true);
+        descriptor = q10;
+    }
+
+    private PartialTimelineComponent$$serializer() {
+    }
+
+    @Override // Th.InterfaceC1672y
+    public a[] childSerializers() {
+        a aVarH = AbstractC5486x7.h(C1654f.f21719a);
+        E e10 = E.f21663a;
+        a aVarH2 = AbstractC5486x7.h(e10);
+        a aVarH3 = AbstractC5486x7.h(e10);
+        a aVarH4 = AbstractC5486x7.h(e10);
+        a aVarH5 = AbstractC5486x7.h(TimelineIconAlignmentDeserializer.INSTANCE);
+        a aVarH6 = AbstractC5486x7.h(Size$$serializer.INSTANCE);
+        Padding$$serializer padding$$serializer = Padding$$serializer.INSTANCE;
+        return new a[]{aVarH, aVarH2, aVarH3, aVarH4, aVarH5, aVarH6, AbstractC5486x7.h(padding$$serializer), AbstractC5486x7.h(padding$$serializer)};
+    }
+
+    @Override // Ph.a
+    public PartialTimelineComponent deserialize(c decoder) {
+        m.e(decoder, "decoder");
+        f descriptor2 = getDescriptor();
+        Sh.a aVarB = decoder.b(descriptor2);
+        int i5 = 0;
+        Boolean bool = null;
+        Integer num = null;
+        Integer num2 = null;
+        Integer num3 = null;
+        TimelineComponent.IconAlignment iconAlignment = null;
+        Size size = null;
+        Padding padding = null;
+        Padding padding2 = null;
+        boolean z10 = true;
+        while (z10) {
+            int iW = aVarB.w(descriptor2);
+            switch (iW) {
+                case -1:
+                    z10 = false;
+                    break;
+                case 0:
+                    bool = (Boolean) aVarB.n(descriptor2, 0, C1654f.f21719a, bool);
+                    i5 |= 1;
+                    break;
+                case 1:
+                    num = (Integer) aVarB.n(descriptor2, 1, E.f21663a, num);
+                    i5 |= 2;
+                    break;
+                case 2:
+                    num2 = (Integer) aVarB.n(descriptor2, 2, E.f21663a, num2);
+                    i5 |= 4;
+                    break;
+                case 3:
+                    num3 = (Integer) aVarB.n(descriptor2, 3, E.f21663a, num3);
+                    i5 |= 8;
+                    break;
+                case 4:
+                    iconAlignment = (TimelineComponent.IconAlignment) aVarB.n(descriptor2, 4, TimelineIconAlignmentDeserializer.INSTANCE, iconAlignment);
+                    i5 |= 16;
+                    break;
+                case 5:
+                    size = (Size) aVarB.n(descriptor2, 5, Size$$serializer.INSTANCE, size);
+                    i5 |= 32;
+                    break;
+                case 6:
+                    padding = (Padding) aVarB.n(descriptor2, 6, Padding$$serializer.INSTANCE, padding);
+                    i5 |= 64;
+                    break;
+                case 7:
+                    padding2 = (Padding) aVarB.n(descriptor2, 7, Padding$$serializer.INSTANCE, padding2);
+                    i5 |= ColorExtractionConstants.MINIMUM_ALPHA_THRESHOLD;
+                    break;
+                default:
+                    throw new Ph.f(iW);
+            }
+        }
+        aVarB.a(descriptor2);
+        return new PartialTimelineComponent(i5, bool, num, num2, num3, iconAlignment, size, padding, padding2, (Y) null);
+    }
+
+    @Override // Ph.a
+    public f getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // Ph.a
+    public void serialize(d encoder, PartialTimelineComponent value) {
+        m.e(encoder, "encoder");
+        m.e(value, "value");
+        f descriptor2 = getDescriptor();
+        b bVarB = encoder.b(descriptor2);
+        PartialTimelineComponent.write$Self$purchases_defaultsRelease(value, bVarB, descriptor2);
+        bVarB.a(descriptor2);
+    }
+
+    @Override // Th.InterfaceC1672y
+    public a[] typeParametersSerializers() {
+        return O.f21683b;
+    }
+}

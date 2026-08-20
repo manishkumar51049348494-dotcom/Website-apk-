@@ -1,0 +1,10 @@
+###### Class P3.i (P3.i)
+.class public final LP3/i;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:Landroid/os/Handler;
+
+.field public b:Ljava/lang/Object;

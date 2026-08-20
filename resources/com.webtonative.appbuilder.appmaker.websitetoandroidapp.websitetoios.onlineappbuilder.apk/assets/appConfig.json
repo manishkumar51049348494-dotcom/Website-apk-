@@ -1,0 +1,585 @@
+{
+    "websiteLink": "https://www.webtonative.com",
+    "testLink": "https://www.webtonative.com",
+    "id": "WPCEFa1SUJ8IZLeiGILU",
+    "appName": "Webtonative",
+    "stepsDone": [
+        "BASIC_APP_DETAILS",
+        "APP_SPLASH",
+        "APP_NOTIFICATION",
+        "AD_MOB",
+        "APP_FEATURES",
+        "WEBVIEW_SETTINGS",
+        "APP_ICON",
+        "DEEP_LINK",
+        "SIDEBAR_NAVIGATION",
+        "W2N_HEADER",
+        "FLOATING_BUTTON",
+        "LINK_HANDLING",
+        "URL_PROTOCOL",
+        "barcode",
+        "INTERNAL_EXTERNAL_LINKS"
+    ],
+    "icon": {
+        "iconText": "W",
+        "backgroundColor": "#ff725e",
+        "fontFamily": "Lobster",
+        "color": "#ffffff",
+        "imgPath": "https://webtonative-user-uploads.s3.ap-south-1.amazonaws.com/WPCEFa1SUJ8IZLeiGILU/8WTA/I5T4/LDIL/Z7Q1/VUPL/1763468452004/Logo.jpg",
+        "fontSize": "40",
+        "fontWeight": "400",
+        "fontFile": "@font-face{font-family:Lobster;font-style:normal;font-weight:400;font-display:swap;src:local(\"Lobster Regular\"),local(\"Lobster-Regular\"),url(https://fonts.gstatic.com/s/lobster/v20/neILzCirqoswsqX9zoKmM4MwWJU.woff2) format(\"woff2\");unicode-range:U+00??,U+0131,U+0152-0153,U+02bb-02bc,U+02c6,U+02da,U+02dc,U+2000-206f,U+2074,U+20ac,U+2122,U+2191,U+2193,U+2212,U+2215,U+feff,U+fffd}"
+    },
+    "bundleId": "com.webtonative.appbuilder.appmaker.websitetoandroidapp.websitetoios.onlineappbuilder",
+    "audioPermission": true,
+    "delivered": true,
+    "versionName": "1",
+    "version": "39",
+    "oneSignalId": "76711484-1666-4150-b91d-3596cff33dd6",
+    "osNotificationSound": [],
+    "pageNavigationLoader": false,
+    "cameraPermission": true,
+    "statusBarColor": "#ffffff",
+    "screenOrientation": "PORTRAIT",
+    "pageNavigationLoaderType": "DEFAULT",
+    "enableNotification": true,
+    "locationPermission": true,
+    "splash": {
+        "customizationType": "WITH_ANIMATION",
+        "backgroundColor": "#ffffff",
+        "fontFamily": "Lobster",
+        "color": "#ffffff",
+        "animationBGColor": "#ffffff",
+        "fontSize": "20",
+        "text": "Webtonative",
+        "fontWeight": "400",
+        "logoUrl": "https://firebasestorage.googleapis.com/v0/b/web-to-native-website.appspot.com/o/splash-screen%2F1639327058652-opengraph.jpg?alt=media&token=762ea81e-49fd-434f-914f-e9ea7037a102",
+        "splashJsonPath": "https://webtonative-user-uploads.s3.ap-south-1.amazonaws.com/WPCEFa1SUJ8IZLeiGILU/lottie-json/XY57/4PJR/EHF2/2VTK/HUIV/1763466888262/w2napp.json",
+        "fontFile": "@font-face{font-family:Lobster;font-style:normal;font-weight:400;font-display:swap;src:local(\"Lobster Regular\"),local(\"Lobster-Regular\"),url(https://fonts.gstatic.com/s/lobster/v20/neILzCirqoswsqX9zoKmM4MwWJU.woff2) format(\"woff2\");unicode-range:U+00??,U+0131,U+0152-0153,U+02bb-02bc,U+02c6,U+02da,U+02dc,U+2000-206f,U+2074,U+20ac,U+2122,U+2191,U+2193,U+2212,U+2215,U+feff,U+fffd}",
+        "splashIconWidth": 200,
+        "splashIconHeight": 200
+    },
+    "enableAdMob": false,
+    "status": "PENDING",
+    "isPaidApk": true,
+    "internalExternalLinks": [
+        {
+            "type": "EXTERNAL",
+            "label": "Non-web links",
+            "regex": "^(?!https?://).*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "type": "EXTERNAL",
+            "label": "Facebook",
+            "regex": "https?://([-\\w]+\\.)*facebook\\.com.*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "type": "EXTERNAL",
+            "label": "Twitter",
+            "regex": "https?://([-\\w]+\\.)*twitter\\.com/.*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "type": "EXTERNAL",
+            "label": "Instagram",
+            "regex": "https?://([-\\w]+\\.)*instagram\\.com/.*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "type": "EXTERNAL",
+            "label": "Google Maps",
+            "regex": "https?://maps\\.google\\.com.*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "type": "EXTERNAL",
+            "label": "Google Maps Search",
+            "regex": "https?://([-\\w]+\\.)*google\\.com/maps/search/.*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "type": "EXTERNAL",
+            "label": "LinkedIn",
+            "regex": "https?://([-\\w]+\\.)*linkedin\\.com/.*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "type": "EXTERNAL",
+            "label": "Whatsapp",
+            "regex": "https?://([-\\w]+\\.)*whatsapp\\.com/.*",
+            "pageType": "CUSTOM"
+        },
+        {
+            "pageType": "MULTIPLE_PAGE",
+            "label": "",
+            "type": "EXTERNAL",
+            "regex": "(^https://www\\.webtonative\\.com/preview/)",
+            "url": "https://www.webtonative.com/preview/"
+        },
+        {
+            "type": "INTERNAL",
+            "label": "All Other Links",
+            "regex": ".*",
+            "pageType": "ALL_PAGES"
+        }
+    ],
+    "connectData": {
+        "active": true,
+        "data": {
+            "widgetId": "SCviHL619BSoqXRldXUUHovIzlTV7PDw",
+            "fileName": "",
+            "fileUrl": "",
+            "iconPosition": "None",
+            "pageSetting": {
+                "url": "",
+                "regex": ".*",
+                "urlType": "ALL_PAGES"
+            },
+            "enable": true
+        }
+    },
+    "googleServiceInfoPlist": "{\n  \"project_info\": {\n    \"project_number\": \"898231483858\",\n    \"firebase_url\": \"https://web-to-native-website.firebaseio.com\",\n    \"project_id\": \"web-to-native-website\",\n    \"storage_bucket\": \"web-to-native-website.appspot.com\"\n  },\n  \"client\": [\n    {\n      \"client_info\": {\n        \"mobilesdk_app_id\": \"1:898231483858:android:56ade82e6b5e1b282f5c0b\",\n        \"android_client_info\": {\n          \"package_name\": \"com.admin.webtonative.com\"\n        }\n      },\n      \"oauth_client\": [\n        {\n          \"client_id\": \"898231483858-iih9k9tvgrg0utj49karh47sp06bsaus.apps.googleusercontent.com\",\n          \"client_type\": 3\n        }\n      ],\n      \"api_key\": [\n        {\n          \"current_key\": \"AIzaSyCcxtm_wMxZX7aDk3CghaBDkGgzjZb6JpA\"\n        }\n      ],\n      \"services\": {\n        \"appinvite_service\": {\n          \"other_platform_oauth_client\": [\n            {\n              \"client_id\": \"898231483858-4oge508hbe3tujeb4ju0hr1r4dh87prh.apps.googleusercontent.com\",\n              \"client_type\": 3\n            },\n            {\n              \"client_id\": \"898231483858-4vpk2l0kvbqbn1cr3ldpo85ces288l0n.apps.googleusercontent.com\",\n              \"client_type\": 2,\n              \"ios_info\": {\n                \"bundle_id\": \"com.webtonative.com\"\n              }\n            }\n          ]\n        }\n      }\n    },\n    {\n      \"client_info\": {\n        \"mobilesdk_app_id\": \"1:898231483858:android:e17026dd987fa44f2f5c0b\",\n        \"android_client_info\": {\n          \"package_name\": \"com.example.webtonativeapp\"\n        }\n      },\n      \"oauth_client\": [\n        {\n          \"client_id\": \"898231483858-iih9k9tvgrg0utj49karh47sp06bsaus.apps.googleusercontent.com\",\n          \"client_type\": 3\n        }\n      ],\n      \"api_key\": [\n        {\n          \"current_key\": \"AIzaSyCcxtm_wMxZX7aDk3CghaBDkGgzjZb6JpA\"\n        }\n      ],\n      \"services\": {\n        \"appinvite_service\": {\n          \"other_platform_oauth_client\": [\n            {\n              \"client_id\": \"898231483858-4oge508hbe3tujeb4ju0hr1r4dh87prh.apps.googleusercontent.com\",\n              \"client_type\": 3\n            },\n            {\n              \"client_id\": \"898231483858-4vpk2l0kvbqbn1cr3ldpo85ces288l0n.apps.googleusercontent.com\",\n              \"client_type\": 2,\n              \"ios_info\": {\n                \"bundle_id\": \"com.webtonative.com\"\n              }\n            }\n          ]\n        }\n      }\n    },\n    {\n      \"client_info\": {\n        \"mobilesdk_app_id\": \"1:898231483858:android:64a0c9cbbe10345e2f5c0b\",\n        \"android_client_info\": {\n          \"package_name\": \"com.webtonative.appbuilder.appmaker.websitetoandroidapp.websitetoios.onlineappbuilder\"\n        }\n      },\n      \"oauth_client\": [\n        {\n          \"client_id\": \"898231483858-iih9k9tvgrg0utj49karh47sp06bsaus.apps.googleusercontent.com\",\n          \"client_type\": 3\n        }\n      ],\n      \"api_key\": [\n        {\n          \"current_key\": \"AIzaSyCcxtm_wMxZX7aDk3CghaBDkGgzjZb6JpA\"\n        }\n      ],\n      \"services\": {\n        \"appinvite_service\": {\n          \"other_platform_oauth_client\": [\n            {\n              \"client_id\": \"898231483858-4oge508hbe3tujeb4ju0hr1r4dh87prh.apps.googleusercontent.com\",\n              \"client_type\": 3\n            },\n            {\n              \"client_id\": \"898231483858-4vpk2l0kvbqbn1cr3ldpo85ces288l0n.apps.googleusercontent.com\",\n              \"client_type\": 2,\n              \"ios_info\": {\n                \"bundle_id\": \"com.webtonative.com\"\n              }\n            }\n          ]\n        }\n      }\n    }\n  ],\n  \"configuration_version\": \"1\"\n}",
+    "disableNotificationInForeground": false,
+    "notificationPermissionOnLaunch": {
+        "enable": true
+    },
+    "barcodeScan": {
+        "active": true,
+        "data": {
+            "headerTitle": "Scan QR Code",
+            "headerSubtitle": "",
+            "scanWindowSize": "medium",
+            "scanAnimation": "none",
+            "borderStyle": "cornered",
+            "cornerRadius": 8,
+            "borderThickness": "default",
+            "defaultZoom": "1.5x",
+            "overlayDarkness": 45,
+            "instructionText": "",
+            "instructionPosition": "above",
+            "footerText": "",
+            "flashlightButton": true,
+            "galleryButton": false,
+            "successVisualFeedback": true,
+            "visualFeedbackType": "checkmark",
+            "beepOnScan": true,
+            "vibrateOnScan": true,
+            "multiScanMode": {
+                "confirmModal": false,
+                "confirmButtonText": "Done",
+                "countBadgeText": "{{count}} products scanned"
+            },
+            "enable": true
+        }
+    },
+    "sidebarNavigation": {
+        "active": true
+    },
+    "iconLibraries": [
+        "lucide",
+        "phosphor",
+        "remix"
+    ],
+    "cashFreePaymentGatewaySupport": true,
+    "w2nHeader": {
+        "active": true,
+        "data": null,
+        "images": {}
+    },
+    "floatingButton": {
+        "active": true,
+        "data": []
+    },
+    "deepLinkDomains": [
+        "dl.webtonative.com"
+    ],
+    "customUrlScheme": "webtonative",
+    "enableFullScreen": false,
+    "systemNavBarColor": "#FFFFFF",
+    "pullToRefresh": false,
+    "allowDoubleBack": false,
+    "addCallbackOnAppResume": false,
+    "disableScreenshot": false,
+    "disableCaching": false,
+    "enableCustomBackHandling": {
+        "enable": false,
+        "mapping": [
+            {
+                "link": "",
+                "type": "all"
+            }
+        ],
+        "regEx": ".*"
+    },
+    "enableWebviewAds": false,
+    "jsBridgeAccess": {
+        "enable": true,
+        "mapping": [
+            {
+                "link": "",
+                "type": "all"
+            }
+        ],
+        "regex": ".*"
+    },
+    "colorConfig": {
+        "primaryColor": "#ff4a26",
+        "textColor": "#FFFFFF"
+    },
+    "kioskMode": false,
+    "allowPinchZoom": false,
+    "disableWebViewOverScrolling": false,
+    "vibrationFeedback": true,
+    "OS_NOTIFICATION_SOUND": {
+        "adonId": "RSlhZlmY9EkrNnasW2Nn",
+        "active": true
+    },
+    "BIOMETRIC": {
+        "adonId": "SSvEYPWpv5MO91gEsgN8",
+        "active": true,
+        "data": {
+            "enable": false
+        }
+    },
+    "SOCIAL_LOGIN": {
+        "data": {
+            "google": {
+                "serverClientId": "898231483858-pnuhrsk0gk11bbjj95gchcum4bofdadu.apps.googleusercontent.com",
+                "clientId": "898231483858-c396u4l84cb96tsr7ukeclc0564mq6qu.apps.googleusercontent.com",
+                "enableGoogleLogin": true,
+                "isLoginFlowEnabled": true,
+                "flowType": "REDIRECT_FLOW"
+            },
+            "enable": true
+        },
+        "adonId": "NjHNtgFBYtHlm9aaVrgf",
+        "active": true
+    },
+    "BARCODE_SCAN": {
+        "adonId": "wnvpA92VPHA1o1W1Kae9",
+        "active": true
+    },
+    "BOTTOM_NAVIGATION": {
+        "adonId": "xXGJMU6loVD7RTll6Hca",
+        "active": true,
+        "data": []
+    },
+    "REVENUECAT": {
+        "data": {
+            "enable": true
+        },
+        "adonId": "692d33361930185bb5a38672",
+        "active": true
+    },
+    "ADVANCED_BOTTOM_NAVIGATION": {
+        "adonId": "9OGbyzOclLFvjOrKsi1A",
+        "active": true
+    },
+    "APP_AUTO_LAUNCH": {
+        "adonId": "6915aa701d746d9a51a326f4",
+        "active": true
+    },
+    "APP_REVIEW": {
+        "adonId": "5T6GNYV2E5JdYQAeuWPL",
+        "active": true,
+        "data": {
+            "enable": true
+        }
+    },
+    "APP_SHORTCUTS": {
+        "adonId": "uv0XO81rSjg8JZB2j4P2",
+        "active": true
+    },
+    "BLUETOOTH": {
+        "adonId": "gLYDT649reMuXObG43pn",
+        "active": true,
+        "data": {
+            "enable": true
+        }
+    },
+    "CUSTOM_MEDIA_PLAYER": {
+        "data": {
+            "enable": false
+        },
+        "adonId": "YtYn4Cnz1hCUaMdHI2Pc",
+        "active": true
+    },
+    "DOWNLOAD_MANAGER": {
+        "data": {
+            "enable": false,
+            "showOfflineOnNoInternetScreen": true,
+            "title": "Downloads",
+            "titleBarBgColor": "#ff745c",
+            "titleBarContentColor": "#ffffff",
+            "downloadButtonText": "Open Offline Downloads",
+            "btnBgColor": "#363942",
+            "borderColor": "#363942",
+            "borderWidth": 4,
+            "roundedCornerPercent": 16,
+            "textColor": "#ffffff"
+        },
+        "adonId": "7XiuD1zWAOWcqFlIN8ky",
+        "active": true
+    },
+    "DYNAMIC_ICON": {
+        "adonId": "Ge34IqYjFpV06TNBDvb9",
+        "active": true
+    },
+    "FIREBASE_ANALYTICS": {
+        "active": true,
+        "adonId": "RlWl27CTI1nxiR5DP3u0",
+        "data": {
+            "enable": true
+        }
+    },
+    "FIREBASE_NOTIFICATION": {
+        "adonId": "2eXKvATmhUxHuKhLXDjM",
+        "active": true,
+        "data": {
+            "enable": true
+        }
+    },
+    "FLOATING_ACTION_MENU": {
+        "adonId": "PrjG7raOCdWNXgOX0PO3",
+        "active": true
+    },
+    "IN_APP_UPDATE": {
+        "adonId": "sqYg4gzzK7i8k0ziGF7E",
+        "active": true,
+        "data": {
+            "enable": true
+        }
+    },
+    "NATIVE_CONTACTS": {
+        "adonId": "9ir8xYvO4QBbTQB9sH6p",
+        "active": true,
+        "data": {
+            "enable": true
+        }
+    },
+    "NATIVE_DATA_STORE": {
+        "data": {
+            "enable": true
+        },
+        "adonId": "iMPdWMncYb4UfyPYHyXD",
+        "active": true
+    },
+    "OFFER_CARD": {
+        "data": {
+            "enable": true
+        },
+        "adonId": "wGsyyCmLxjpuZaQj54ok",
+        "active": true
+    },
+    "ONBOARDING_SCREEN": {
+        "data": {
+            "enable": false,
+            "enabled": false,
+            "version": 1,
+            "bgColor": "#ffffff",
+            "showAlways": false,
+            "showOnAppUpdate": false,
+            "showOnInterval": {
+                "isActive": false,
+                "intervalInDays": 0
+            },
+            "pageIndicator": {
+                "inactiveColor": "#AAAAAA",
+                "activeColor": "#494949",
+                "position": "bottom",
+                "type": "circle"
+            },
+            "actionButtons": [
+                {
+                    "btnBgColor": "#8153cc",
+                    "borderColor": "#8153cc",
+                    "borderWidth": 4,
+                    "text": "Register Now",
+                    "roundedCornerPercent": 8,
+                    "textColor": "#ffffff",
+                    "url": "#"
+                },
+                {
+                    "btnBgColor": "#ffffff",
+                    "borderColor": "#8153cc",
+                    "borderWidth": 4,
+                    "text": "Login",
+                    "roundedCornerPercent": 8,
+                    "textColor": "#8153cc",
+                    "url": "#"
+                }
+            ],
+            "skipButton": {
+                "btnBgColor": "#ffffff",
+                "borderColor": "#ffffff",
+                "borderWidth": 0,
+                "text": "Skip",
+                "roundedCornerPercent": 50,
+                "textColor": "#000000"
+            },
+            "pages": [
+                {
+                    "showSkipButton": true,
+                    "elements": [
+                        {
+                            "fileName": "page1.png",
+                            "fileUrl": "https://firebasestorage.googleapis.com/v0/b/web-to-native-dev.appspot.com/o/user-uploads%2F5fJ86hD33AJJdztD1c5V%2Fonboarding-pages%2Ficon_ANDROID1696656813884.png?alt=media&token=01792979-88be-4040-9e6d-e40c3550aa5f",
+                            "type": "image"
+                        },
+                        {
+                            "fontSize": 32,
+                            "type": "text",
+                            "value": "Engage with customers",
+                            "textColor": "#363942",
+                            "fontWeight": 700
+                        },
+                        {
+                            "fontSize": 14,
+                            "type": "text",
+                            "value": "Chat with your customers, anytime, anywhere with ease",
+                            "textColor": "#363942",
+                            "fontWeight": 400
+                        }
+                    ],
+                    "topMarginPercent": 7
+                },
+                {
+                    "showSkipButton": true,
+                    "elements": [
+                        {
+                            "fileName": "page2.png",
+                            "fileUrl": "https://firebasestorage.googleapis.com/v0/b/web-to-native-dev.appspot.com/o/user-uploads%2F5fJ86hD33AJJdztD1c5V%2Fonboarding-pages%2Ficon_ANDROID1696656922809.png?alt=media&token=20f39624-1633-4db8-8131-81515c370c72",
+                            "type": "image"
+                        },
+                        {
+                            "fontSize": 32,
+                            "type": "text",
+                            "value": "Add notes",
+                            "textColor": "#363942",
+                            "fontWeight": 700
+                        },
+                        {
+                            "fontSize": 14,
+                            "type": "text",
+                            "value": "Add notes for your contacts to organize information in a structured way",
+                            "textColor": "#363942",
+                            "fontWeight": 400
+                        }
+                    ],
+                    "topMarginPercent": 7
+                },
+                {
+                    "showSkipButton": true,
+                    "elements": [
+                        {
+                            "fileName": "page3.png",
+                            "fileUrl": "https://firebasestorage.googleapis.com/v0/b/web-to-native-dev.appspot.com/o/user-uploads%2F5fJ86hD33AJJdztD1c5V%2Fonboarding-pages%2Ficon_ANDROID1696656996829.png?alt=media&token=722f8c1e-c68a-404f-8c28-82a2d3fd1d65",
+                            "type": "image"
+                        },
+                        {
+                            "fontSize": 32,
+                            "type": "text",
+                            "value": "Add tags",
+                            "textColor": "#363942",
+                            "fontWeight": 700
+                        },
+                        {
+                            "fontSize": 14,
+                            "type": "text",
+                            "value": "Add tags to sort information making it easier to access content when you need it",
+                            "textColor": "#363942",
+                            "fontWeight": 400
+                        }
+                    ],
+                    "topMarginPercent": 14
+                },
+                {
+                    "showSkipButton": true,
+                    "elements": [
+                        {
+                            "fileName": "page4.png",
+                            "fileUrl": "https://firebasestorage.googleapis.com/v0/b/web-to-native-dev.appspot.com/o/user-uploads%2F5fJ86hD33AJJdztD1c5V%2Fonboarding-pages%2Ficon_ANDROID1696657066002.png?alt=media&token=923d0a47-1cc4-42a5-a99b-523aee0883fe",
+                            "type": "image"
+                        },
+                        {
+                            "fontSize": 32,
+                            "type": "text",
+                            "value": "Assign chats",
+                            "textColor": "#363942",
+                            "fontWeight": 700
+                        },
+                        {
+                            "fontSize": 14,
+                            "type": "text",
+                            "value": "Assign chats to others for faster responses and happier customers",
+                            "textColor": "#363942",
+                            "fontWeight": 400
+                        }
+                    ],
+                    "topMarginPercent": 16
+                }
+            ]
+        },
+        "adonId": "gCdNH96COjKZuYHsgBK2",
+        "active": true
+    },
+    "SECONDARY_NAVIGATION": {
+        "adonId": "FyaerSL42gezziMFk2Tx",
+        "active": true
+    },
+    "LIVE_PREVIEW": {
+        "active": true,
+        "data": {
+            "enable": true
+        }
+    },
+    "PASSCODE": {
+        "adonId": "6970afed73faf06c7c4e2a01",
+        "active": true
+    },
+    "MULTI_PURPOSE_MODAL": {
+        "adonId": "69cbc1bf8dea3976144d76ae",
+        "active": true,
+        "pricingType": "onetime"
+    },
+    "applicationId": "com.webtonative.appbuilder.appmaker.websitetoandroidapp.websitetoios.onlineappbuilder",
+    "iconImg": "https://webtonative-user-uploads.s3.ap-south-1.amazonaws.com/WPCEFa1SUJ8IZLeiGILU/8WTA/I5T4/LDIL/Z7Q1/VUPL/1763468452004/Logo.jpg",
+    "adMobId": "",
+    "bannerAdId": "",
+    "openAdId": "",
+    "splashWithAnimation": true,
+    "backgroundColor": "#ffffff",
+    "logoUrl": null,
+    "envs": {
+        "BASE_URL": "https://www.webtonative.com",
+        "API_URL": "https://www.webtonative.com",
+        "stage": "PRODUCTION"
+    },
+    "isSubscriptionEnabled": true,
+    "isPaid": true,
+    "displayId": 1639326419196,
+    "buildCollectionId": "6a6b35ed3652ddeccdcc56ff",
+    "v": 14,
+    "latestGenerationDataUpdatedAt": "2026-07-30T11:30:53.560Z",
+    "customPackageId": "ANDROID_PREMIUM",
+    "backPressExit": {
+        "disableBackButton": false,
+        "blockBackMapping": [
+            {
+                "type": "all",
+                "link": ""
+            }
+        ],
+        "blockBackRegEx": ".*",
+        "exitType": "CONFIRMATION",
+        "exitMessage": "Press back again to exit",
+        "exitPages": []
+    },
+    "widgets": [],
+    "platform": "android",
+    "addonsLength": 30,
+    "deltaTime": 30,
+    "barcodeEnabled": true
+}

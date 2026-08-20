@@ -1,0 +1,26 @@
+package v8;
+
+import com.google.firebase.encoders.FieldDescriptor;
+import com.google.firebase.encoders.ObjectEncoder;
+import com.google.firebase.encoders.ObjectEncoderContext;
+import o0.AbstractC4472a;
+
+/* JADX INFO: renamed from: v8.c2, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+public final class C5604c2 implements ObjectEncoder {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final C5604c2 f44421a = new C5604c2();
+
+    static {
+        AbstractC4472a.t(5, AbstractC4472a.r(4, AbstractC4472a.r(3, FieldDescriptor.builder("languageOption"), "isUsingLegacyApi"), "sdkVersion"));
+    }
+
+    @Override // com.google.firebase.encoders.Encoder
+    public final /* synthetic */ void encode(Object obj, ObjectEncoderContext objectEncoderContext) {
+        if (obj != null) {
+            throw new ClassCastException();
+        }
+        throw null;
+    }
+}

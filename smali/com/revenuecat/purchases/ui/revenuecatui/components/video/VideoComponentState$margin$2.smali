@@ -1,0 +1,130 @@
+###### Class com.revenuecat.purchases.ui.revenuecatui.components.video.VideoComponentState$margin$2 (com.revenuecat.purchases.ui.revenuecatui.components.video.VideoComponentState$margin$2)
+.class final Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState$margin$2;
+.super Lkotlin/jvm/internal/n;
+.source "SourceFile"
+
+# interfaces
+.implements Lfg/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;-><init>(Lz5/c;Lh2/c;ZLh2/m;Lcom/revenuecat/purchases/ui/revenuecatui/components/style/VideoComponentStyle;Lfg/a;Lfg/a;Lfg/a;Lfg/a;Lfg/a;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/n;",
+        "Lfg/a;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0010\u0003\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002"
+    }
+    d2 = {
+        "Lo0/o0;",
+        "invoke",
+        "()Lo0/o0;",
+        "<anonymous>"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;
+
+
+# direct methods
+.method public constructor <init>(Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState$margin$2;->this$0:Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .registers 2
+
+    .line 1
+    invoke-virtual {p0}, Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState$margin$2;->invoke()Lo0/o0;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invoke()Lo0/o0;
+    .registers 5
+
+    .line 2
+    iget-object v0, p0, Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState$margin$2;->this$0:Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;
+
+    invoke-static {v0}, Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;->access$getPresentedPartial(Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;)Lcom/revenuecat/purchases/ui/revenuecatui/components/PresentedVideoPartial;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1f
+
+    invoke-virtual {v0}, Lcom/revenuecat/purchases/ui/revenuecatui/components/PresentedVideoPartial;->getPartial()Lcom/revenuecat/purchases/paywalls/components/PartialVideoComponent;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1f
+
+    invoke-virtual {v0}, Lcom/revenuecat/purchases/paywalls/components/PartialVideoComponent;->getMargin()Lcom/revenuecat/purchases/paywalls/components/properties/Padding;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1f
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-static {v0, v3, v1, v2}, Lcom/revenuecat/purchases/ui/revenuecatui/components/ktx/PaddingKt;->toPaddingValues$default(Lcom/revenuecat/purchases/paywalls/components/properties/Padding;ZILjava/lang/Object;)Lo0/o0;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1e
+
+    goto :goto_1f
+
+    :cond_1e
+    return-object v0
+
+    :cond_1f
+    :goto_1f
+    iget-object v0, p0, Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState$margin$2;->this$0:Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;
+
+    invoke-static {v0}, Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;->access$getStyle$p(Lcom/revenuecat/purchases/ui/revenuecatui/components/video/VideoComponentState;)Lcom/revenuecat/purchases/ui/revenuecatui/components/style/VideoComponentStyle;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/revenuecat/purchases/ui/revenuecatui/components/style/VideoComponentStyle;->getMargin()Lo0/o0;
+
+    move-result-object v0
+
+    return-object v0
+.end method
